@@ -1,0 +1,11 @@
+{
+  "name": "a11y-inspector-dev",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "node skills/a11y-inspector/scripts/setup.mjs",
+    "test": "node --test tests/unit.test.mjs tests/audit.test.mjs",
+    "docs": "node tools/build-wcag-md.mjs"
+  }
+}

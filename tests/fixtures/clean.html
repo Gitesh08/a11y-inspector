@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a table | Example Kitchen</title>
+<!-- Nothing here should be reported as a failure. -->
+<style>
+:root{color-scheme:light dark}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}*{box-sizing:border-box}body{margin:0;padding-top:4rem;font:1rem/1.6 system-ui,sans-serif;color:#1d2327;background:#fff}
+a{color:#0b4f8a}:focus-visible{outline:3px solid #0b4f8a;outline-offset:2px}
+.bar{position:fixed;top:0;left:0;right:0;background:#fff;border-bottom:1px solid #5b646c;padding:.5rem 1rem}.tall{height:1400px}
+.ring{display:flex;align-items:center;gap:1.5rem}.ring input{width:13px;height:13px;opacity:.01;margin:0}.ring label{margin:0;position:relative;padding-left:2.5rem}.ring label::before{content:"";position:absolute;left:0;top:0;width:1.5rem;height:1.5rem;border:2px solid #5b646c}.ring input:focus-visible+label::before{outline:3px solid #0b4f8a;outline-offset:2px}
+.card{border:1px solid #5b646c;padding:1rem}.card .pic{height:4rem;background:#e9ecee;cursor:pointer}
+.skip{z-index:2;position:absolute;left:1rem;top:-5rem;background:#fff;padding:.75rem}.skip:focus{top:1rem}
+header,main,footer{max-width:60rem;margin:auto;padding:1rem}
+nav ul{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;padding:0}nav a{display:inline-block;padding:.5rem}
+label{display:block;margin-top:1rem}input[type=text],input[type=email]{width:100%;max-width:24rem;padding:.6rem;border:1px solid #5b646c;background:#fff;color:#1d2327;font:inherit}
+button{background:#0b4f8a;color:#fff;border:2px solid #0b4f8a;padding:.75rem 1.25rem;font:inherit}button:hover{background:#083a66}
+.check{position:relative}.check input{position:absolute;opacity:0;width:1px;height:1px}.check span{display:inline-block;padding:.5rem;border:2px solid #5b646c}.check input:focus-visible+span{outline:3px solid #0b4f8a;outline-offset:2px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;min-width:30rem}th,td{padding:.5rem;text-align:left;border-bottom:1px solid #5b646c}
+.dot{width:1rem;height:1rem;background:#0b4f8a}@media (prefers-reduced-motion:no-preference){.dot{animation:in 1s 1 both}}@keyframes in{from{transform:translateX(-1rem)}}
+@media (prefers-color-scheme:dark){body,.skip,.bar{background:#14181b;color:#eceff1}a{color:#8cc4f5}:focus-visible,.check input:focus-visible+span{outline-color:#8cc4f5}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="bar" role="region" aria-label="Opening hours"><a href="#visit">Open until 11pm today</a></div>
+<header><nav aria-label="Main"><ul><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit us</a></li></ul></nav></header>
+<main id="main" tabindex="-1">
+<h1>Book a table</h1>
+<p>Read our <a href="#cancel">cancellation policy</a> before you book. <span lang="hi">आपका स्वागत है</span></p>
+<img width="120" height="80" alt="Two people sharing a thali at a corner table" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80'%3E%3Crect width='120' height='80' fill='%23c98'/%3E%3C/svg%3E">
+<h2>Your details</h2>
+<form>
+<label for="n">Full name</label><input id="n" type="text" autocomplete="name">
+<label for="e">Email</label><input id="e" type="email" autocomplete="email" aria-describedby="eh"><p id="eh">We only use it to confirm your booking.</p>
+<label class="check"><input type="checkbox"><span>Send me a reminder</span></label>
+<p><button type="button">Request booking</button></p>
+</form>
+<div class="ring"><input type="checkbox" id="r"><label for="r">Window seat</label></div>
+<h2>Offers</h2>
+<div class="card"><div class="pic" onclick="location.hash='offer'"></div><h3><a href="#offer">Weekday lunch offer</a></h3></div>
+<div class="tall"></div>
+<h2 id="menu">Set menus</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Set menus table"><table><caption>Prices per person</caption><thead><tr><th scope="col">Menu</th><th scope="col">Courses</th><th scope="col">Price</th></tr></thead><tbody><tr><th scope="row">Lunch</th><td>2</td><td>₹900</td></tr></tbody></table></div>
+<div class="dot"></div>
+</main>
+<footer><p id="visit">12 Example Road</p></footer>
+</body></html>

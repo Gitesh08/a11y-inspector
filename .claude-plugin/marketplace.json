@@ -1,0 +1,14 @@
+{
+  "name": "a11y-inspector",
+  "description": "Accessibility audits, fixes and guidance for websites",
+  "owner": { "name": "YOUR NAME" },
+  "plugins": [
+    {
+      "name": "a11y-inspector",
+      "source": "./",
+      "description": "Audits websites for accessibility end to end, fixes the code and proves the fix.",
+      "category": "development",
+      "keywords": ["accessibility", "a11y", "wcag", "contrast"]
+    }
+  ]
+}

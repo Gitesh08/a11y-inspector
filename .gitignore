@@ -1,0 +1,6 @@
+node_modules/
+a11y-report*/
+a11y-before/
+a11y-after/
+*.skill
+.DS_Store

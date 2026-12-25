@@ -1,0 +1,1093 @@
+[
+ {
+  "id": "1.1.1",
+  "name": "Non-text Content",
+  "level": "A",
+  "since": "2.0",
+  "slug": "non-text-content",
+  "who": [
+   "blind",
+   "low-vision",
+   "deaf"
+  ],
+  "plain": "Every image, icon, chart and control has a text alternative that does the same job; decoration is hidden from assistive tech.",
+  "test": "Read each alt out of context: does it carry the image's purpose here? Linked images describe the destination. Charts need a summary plus the data. Decorative images use alt=\"\"."
+ },
+ {
+  "id": "1.2.1",
+  "name": "Audio-only and Video-only (Prerecorded)",
+  "level": "A",
+  "since": "2.0",
+  "slug": "audio-only-and-video-only-prerecorded",
+  "who": [
+   "blind",
+   "deaf"
+  ],
+  "plain": "Recorded audio has a transcript; silent video has a text or audio equivalent.",
+  "test": "Find each podcast, clip and silent video. Check a complete, linked equivalent sits next to it."
+ },
+ {
+  "id": "1.2.2",
+  "name": "Captions (Prerecorded)",
+  "level": "A",
+  "since": "2.0",
+  "slug": "captions-prerecorded",
+  "who": [
+   "deaf",
+   "cognitive"
+  ],
+  "plain": "Recorded video with sound has accurate, synchronised captions.",
+  "test": "Play with sound off. Check speakers, key sounds, timing and punctuation. Unedited auto-captions rarely qualify."
+ },
+ {
+  "id": "1.2.3",
+  "name": "Audio Description or Media Alternative (Prerecorded)",
+  "level": "A",
+  "since": "2.0",
+  "slug": "audio-description-or-media-alternative-prerecorded",
+  "who": [
+   "blind",
+   "low-vision"
+  ],
+  "plain": "Important visual information in video is also spoken or written out.",
+  "test": "Listen without watching. Anything you miss needs audio description or a full text alternative."
+ },
+ {
+  "id": "1.2.4",
+  "name": "Captions (Live)",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "captions-live",
+  "who": [
+   "deaf"
+  ],
+  "plain": "Live video with sound has live captions.",
+  "test": "Join a live stream or ask how captions are supplied. Record as not applicable if there is no live media."
+ },
+ {
+  "id": "1.2.5",
+  "name": "Audio Description (Prerecorded)",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "audio-description-prerecorded",
+  "who": [
+   "blind",
+   "low-vision"
+  ],
+  "plain": "Recorded video has audio description where the soundtrack alone is not enough.",
+  "test": "As 1.2.3, but a transcript no longer counts at AA: there must be described audio, or nothing visual that needs describing."
+ },
+ {
+  "id": "1.2.6",
+  "name": "Sign Language (Prerecorded)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "sign-language-prerecorded",
+  "who": [
+   "deaf"
+  ],
+  "plain": "Recorded speech has a sign language version.",
+  "test": "Check for an interpreted version."
+ },
+ {
+  "id": "1.2.7",
+  "name": "Extended Audio Description (Prerecorded)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "extended-audio-description-prerecorded",
+  "who": [
+   "blind"
+  ],
+  "plain": "Video pauses to fit longer descriptions where needed.",
+  "test": "Check scenes with no gap for description."
+ },
+ {
+  "id": "1.2.8",
+  "name": "Media Alternative (Prerecorded)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "media-alternative-prerecorded",
+  "who": [
+   "blind",
+   "deaf"
+  ],
+  "plain": "Recorded video has a full text alternative.",
+  "test": "Check that a complete transcript covers sound and visuals."
+ },
+ {
+  "id": "1.2.9",
+  "name": "Audio-only (Live)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "audio-only-live",
+  "who": [
+   "deaf"
+  ],
+  "plain": "Live audio has a live text version.",
+  "test": "Check live radio or calls for captions."
+ },
+ {
+  "id": "1.3.1",
+  "name": "Info and Relationships",
+  "level": "A",
+  "since": "2.0",
+  "slug": "info-and-relationships",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Structure you can see (headings, lists, tables, groups, labels) is also in the code.",
+  "test": "List the headings: do they outline the page? Are related radios in a fieldset with a legend? Do data tables have real header cells? Is anything a heading in looks only?"
+ },
+ {
+  "id": "1.3.2",
+  "name": "Meaningful Sequence",
+  "level": "A",
+  "since": "2.0",
+  "slug": "meaningful-sequence",
+  "who": [
+   "blind"
+  ],
+  "plain": "The order in the code makes sense when read straight through.",
+  "test": "Turn off CSS or read with a screen reader. Watch for flex/grid order, row-reverse and absolutely placed text."
+ },
+ {
+  "id": "1.3.3",
+  "name": "Sensory Characteristics",
+  "level": "A",
+  "since": "2.0",
+  "slug": "sensory-characteristics",
+  "who": [
+   "blind",
+   "low-vision",
+   "cvd"
+  ],
+  "plain": "Instructions do not rely only on shape, size, position, colour or sound.",
+  "test": "Search for copy such as \"the green button\", \"on the right\" or \"the round icon\" and check a name is given too."
+ },
+ {
+  "id": "1.3.4",
+  "name": "Orientation",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "orientation",
+  "who": [
+   "motor",
+   "low-vision"
+  ],
+  "plain": "The page works in portrait and landscape.",
+  "test": "Rotate a phone. Nothing should be locked or ask the person to turn the device unless it is essential."
+ },
+ {
+  "id": "1.3.5",
+  "name": "Identify Input Purpose",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "identify-input-purpose",
+  "who": [
+   "cognitive",
+   "motor"
+  ],
+  "plain": "Fields about the person use the standard autocomplete tokens.",
+  "test": "Check name, email, phone, address, birthday and card fields for the right autocomplete value."
+ },
+ {
+  "id": "1.3.6",
+  "name": "Identify Purpose",
+  "level": "AAA",
+  "since": "2.1",
+  "slug": "identify-purpose",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "The purpose of controls, icons and regions is available in code.",
+  "test": "Check landmarks and consistent, machine-readable icon meaning."
+ },
+ {
+  "id": "1.4.1",
+  "name": "Use of Color",
+  "level": "A",
+  "since": "2.0",
+  "slug": "use-of-color",
+  "who": [
+   "cvd",
+   "low-vision",
+   "blind"
+  ],
+  "plain": "Colour is never the only sign of meaning, state or a link.",
+  "test": "View the greyscale screenshot. Can you still find errors, required fields, the selected tab, chart series and links in text?"
+ },
+ {
+  "id": "1.4.2",
+  "name": "Audio Control",
+  "level": "A",
+  "since": "2.0",
+  "slug": "audio-control",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Sound that plays by itself for over 3 seconds can be paused or turned down.",
+  "test": "Load each page with sound on. Look for a pause or mute control near the top."
+ },
+ {
+  "id": "1.4.3",
+  "name": "Contrast (Minimum)",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "contrast-minimum",
+  "who": [
+   "low-vision",
+   "cvd"
+  ],
+  "plain": "Text reaches 4.5:1 against its background, or 3:1 when large (24px, or 18.66px bold).",
+  "test": "Check text over photos and gradients at its worst spot, plus hover, focus, error, visited and dark-mode states. Disabled controls and logos are exempt."
+ },
+ {
+  "id": "1.4.4",
+  "name": "Resize Text",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "resize-text",
+  "who": [
+   "low-vision"
+  ],
+  "plain": "Text can grow to 200% with nothing lost.",
+  "test": "Zoom to 200%. Look for clipped, overlapping or missing text and controls."
+ },
+ {
+  "id": "1.4.5",
+  "name": "Images of Text",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "images-of-text",
+  "who": [
+   "low-vision",
+   "cognitive"
+  ],
+  "plain": "Real text is used in place of pictures of words, logos aside.",
+  "test": "Try to select the text in banners, quotes and buttons. If you cannot, it may be an image."
+ },
+ {
+  "id": "1.4.6",
+  "name": "Contrast (Enhanced)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "contrast-enhanced",
+  "who": [
+   "low-vision"
+  ],
+  "plain": "Text reaches 7:1, or 4.5:1 when large.",
+  "test": "Run the audit with --level AAA."
+ },
+ {
+  "id": "1.4.7",
+  "name": "Low or No Background Audio",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "low-or-no-background-audio",
+  "who": [
+   "deaf",
+   "cognitive"
+  ],
+  "plain": "Speech is not drowned by background sound.",
+  "test": "Listen for music under speech."
+ },
+ {
+  "id": "1.4.8",
+  "name": "Visual Presentation",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "visual-presentation",
+  "who": [
+   "cognitive",
+   "low-vision"
+  ],
+  "plain": "Text blocks can be narrow, unjustified, well spaced and recoloured.",
+  "test": "Check for a measure under 80 characters, no justified text and 1.5 line spacing."
+ },
+ {
+  "id": "1.4.9",
+  "name": "Images of Text (No Exception)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "images-of-text-no-exception",
+  "who": [
+   "low-vision"
+  ],
+  "plain": "Images of text are decoration or essential only.",
+  "test": "Check that every meaningful word is real text."
+ },
+ {
+  "id": "1.4.10",
+  "name": "Reflow",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "reflow",
+  "who": [
+   "low-vision",
+   "motor"
+  ],
+  "plain": "At 320 CSS px wide (400% zoom on a 1280px window) people scroll one way only.",
+  "test": "Zoom to 400% on desktop. Check menus, dialogs, sticky bars and forms. Maps, data tables, code and diagrams may scroll inside their own area."
+ },
+ {
+  "id": "1.4.11",
+  "name": "Non-text Contrast",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "non-text-contrast",
+  "who": [
+   "low-vision"
+  ],
+  "plain": "Control edges, icons, states and the meaningful parts of graphics reach 3:1.",
+  "test": "Check field borders, checkbox ticks, toggle on/off states, icon buttons, focus rings and chart lines against what is next to them."
+ },
+ {
+  "id": "1.4.12",
+  "name": "Text Spacing",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "text-spacing",
+  "who": [
+   "low-vision",
+   "cognitive"
+  ],
+  "plain": "Wider line, letter, word and paragraph spacing does not break the page.",
+  "test": "Apply line height 1.5, letter 0.12em, word 0.16em and paragraph spacing 2em. Nothing should be cut off or overlap."
+ },
+ {
+  "id": "1.4.13",
+  "name": "Content on Hover or Focus",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "content-on-hover-or-focus",
+  "who": [
+   "low-vision",
+   "motor"
+  ],
+  "plain": "Pop-ups on hover or focus can be dismissed, hovered over and stay until no longer wanted.",
+  "test": "For each tooltip and hover menu: press Escape to close it, move the pointer onto it, and wait to see that it does not vanish."
+ },
+ {
+  "id": "2.1.1",
+  "name": "Keyboard",
+  "level": "A",
+  "since": "2.0",
+  "slug": "keyboard",
+  "who": [
+   "motor",
+   "blind"
+  ],
+  "plain": "Everything works with a keyboard alone.",
+  "test": "Unplug the mouse. Finish the main tasks with Tab, Shift+Tab, Enter, Space, arrows and Escape. Try menus, sliders, date pickers, uploads and hover-only features."
+ },
+ {
+  "id": "2.1.2",
+  "name": "No Keyboard Trap",
+  "level": "A",
+  "since": "2.0",
+  "slug": "no-keyboard-trap",
+  "who": [
+   "motor",
+   "blind"
+  ],
+  "plain": "Focus can always leave a component using the keyboard.",
+  "test": "Tab into and out of embeds, editors, players and dialogs. A modal may loop focus, but Escape or a close button must release it."
+ },
+ {
+  "id": "2.1.3",
+  "name": "Keyboard (No Exception)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "keyboard-no-exception",
+  "who": [
+   "motor",
+   "blind"
+  ],
+  "plain": "Every function works by keyboard with no exceptions.",
+  "test": "Include drawing and path-based features."
+ },
+ {
+  "id": "2.1.4",
+  "name": "Character Key Shortcuts",
+  "level": "A",
+  "since": "2.1",
+  "slug": "character-key-shortcuts",
+  "who": [
+   "speech",
+   "motor"
+  ],
+  "plain": "Single-letter shortcuts can be turned off, remapped or only work on focus.",
+  "test": "Press letters outside any field. If something happens, look for a setting to change it."
+ },
+ {
+  "id": "2.2.1",
+  "name": "Timing Adjustable",
+  "level": "A",
+  "since": "2.0",
+  "slug": "timing-adjustable",
+  "who": [
+   "cognitive",
+   "motor",
+   "blind"
+  ],
+  "plain": "Time limits can be turned off, adjusted or extended.",
+  "test": "Ask about session length and holds. Is there a warning with at least 20 seconds to extend it with one simple action?"
+ },
+ {
+  "id": "2.2.2",
+  "name": "Pause, Stop, Hide",
+  "level": "A",
+  "since": "2.0",
+  "slug": "pause-stop-hide",
+  "who": [
+   "cognitive",
+   "vestibular"
+  ],
+  "plain": "Moving, blinking or updating content that starts by itself can be paused.",
+  "test": "Look for carousels, tickers, background video and live feeds that run over 5 seconds. Find and use the pause control by keyboard."
+ },
+ {
+  "id": "2.2.3",
+  "name": "No Timing",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "no-timing",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "There are no time limits.",
+  "test": "Ask about every limit."
+ },
+ {
+  "id": "2.2.4",
+  "name": "Interruptions",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "interruptions",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Interruptions can be postponed or switched off.",
+  "test": "Look for alerts, chat prompts and pop-ups."
+ },
+ {
+  "id": "2.2.5",
+  "name": "Re-authenticating",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "re-authenticating",
+  "who": [
+   "cognitive",
+   "motor"
+  ],
+  "plain": "No data is lost when a session ends and the person signs back in.",
+  "test": "Let a session expire halfway through a form."
+ },
+ {
+  "id": "2.2.6",
+  "name": "Timeouts",
+  "level": "AAA",
+  "since": "2.1",
+  "slug": "timeouts",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "People are told how long before inactivity loses their data.",
+  "test": "Look for a stated time limit at the start."
+ },
+ {
+  "id": "2.3.1",
+  "name": "Three Flashes or Below Threshold",
+  "level": "A",
+  "since": "2.0",
+  "slug": "three-flashes-or-below-threshold",
+  "who": [
+   "seizure"
+  ],
+  "plain": "Nothing flashes more than three times a second.",
+  "test": "Watch video, ads and animation. Test anything doubtful with a photosensitive analysis tool."
+ },
+ {
+  "id": "2.3.2",
+  "name": "Three Flashes",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "three-flashes",
+  "who": [
+   "seizure"
+  ],
+  "plain": "Nothing flashes more than three times a second at any size.",
+  "test": "Check every animation."
+ },
+ {
+  "id": "2.3.3",
+  "name": "Animation from Interactions",
+  "level": "AAA",
+  "since": "2.1",
+  "slug": "animation-from-interactions",
+  "who": [
+   "vestibular"
+  ],
+  "plain": "Motion triggered by interaction can be turned off.",
+  "test": "Turn on reduced motion and scroll, open and navigate."
+ },
+ {
+  "id": "2.4.1",
+  "name": "Bypass Blocks",
+  "level": "A",
+  "since": "2.0",
+  "slug": "bypass-blocks",
+  "who": [
+   "motor",
+   "blind"
+  ],
+  "plain": "There is a way past repeated blocks such as the header.",
+  "test": "Press Tab once on a fresh page. Use the skip link and press Tab again: focus should now be inside the main content."
+ },
+ {
+  "id": "2.4.2",
+  "name": "Page Titled",
+  "level": "A",
+  "since": "2.0",
+  "slug": "page-titled",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Each page has a title that says what it is.",
+  "test": "Compare titles across tabs. They should be unique, with the specific part first, and update on in-app navigation and form errors."
+ },
+ {
+  "id": "2.4.3",
+  "name": "Focus Order",
+  "level": "A",
+  "since": "2.0",
+  "slug": "focus-order",
+  "who": [
+   "motor",
+   "blind"
+  ],
+  "plain": "Focus moves in an order that keeps the meaning.",
+  "test": "Follow the numbered focus map. Open a dialog: focus goes in, and returns to the trigger when it closes. New content is reached next, not at the page end."
+ },
+ {
+  "id": "2.4.4",
+  "name": "Link Purpose (In Context)",
+  "level": "A",
+  "since": "2.0",
+  "slug": "link-purpose-in-context",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Each link's purpose is clear from its text or its sentence.",
+  "test": "List the links on their own. Fix \"click here\", \"read more\" and bare URLs, or add the subject to the name."
+ },
+ {
+  "id": "2.4.5",
+  "name": "Multiple Ways",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "multiple-ways",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "There is more than one way to find a page, steps in a process aside.",
+  "test": "Look for two of: navigation, search, site map, related links or an index."
+ },
+ {
+  "id": "2.4.6",
+  "name": "Headings and Labels",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "headings-and-labels",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Headings and labels describe their topic or purpose.",
+  "test": "Read headings and labels on their own. Would you know what each one is for?"
+ },
+ {
+  "id": "2.4.7",
+  "name": "Focus Visible",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "focus-visible",
+  "who": [
+   "motor",
+   "low-vision",
+   "cognitive"
+  ],
+  "plain": "You can always see which element has keyboard focus.",
+  "test": "Tab through every state, including on dark sections, over images, and on cards and custom checkboxes."
+ },
+ {
+  "id": "2.4.8",
+  "name": "Location",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "location",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "People can tell where they are in the site.",
+  "test": "Look for breadcrumbs or a marked current page."
+ },
+ {
+  "id": "2.4.9",
+  "name": "Link Purpose (Link Only)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "link-purpose-link-only",
+  "who": [
+   "blind",
+   "cognitive"
+  ],
+  "plain": "Links make sense from their text alone.",
+  "test": "List links out of context."
+ },
+ {
+  "id": "2.4.10",
+  "name": "Section Headings",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "section-headings",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "Content is divided up with headings.",
+  "test": "Check long pages for regular, useful headings."
+ },
+ {
+  "id": "2.4.11",
+  "name": "Focus Not Obscured (Minimum)",
+  "level": "AA",
+  "since": "2.2",
+  "slug": "focus-not-obscured-minimum",
+  "who": [
+   "motor",
+   "low-vision"
+  ],
+  "plain": "The focused element is not completely hidden by sticky bars, banners or chat widgets.",
+  "test": "Tab forwards and backwards with cookie banners and sticky headers showing, at desktop and phone widths."
+ },
+ {
+  "id": "2.4.12",
+  "name": "Focus Not Obscured (Enhanced)",
+  "level": "AAA",
+  "since": "2.2",
+  "slug": "focus-not-obscured-enhanced",
+  "who": [
+   "motor",
+   "low-vision"
+  ],
+  "plain": "No part of the focused element is hidden.",
+  "test": "Tab with every sticky element showing."
+ },
+ {
+  "id": "2.4.13",
+  "name": "Focus Appearance",
+  "level": "AAA",
+  "since": "2.2",
+  "slug": "focus-appearance",
+  "who": [
+   "low-vision",
+   "motor"
+  ],
+  "plain": "The focus indicator is large and changes by at least 3:1.",
+  "test": "Aim for at least a 2px solid outline around the control."
+ },
+ {
+  "id": "2.5.1",
+  "name": "Pointer Gestures",
+  "level": "A",
+  "since": "2.1",
+  "slug": "pointer-gestures",
+  "who": [
+   "motor"
+  ],
+  "plain": "Swipes, pinches and path gestures have a single-tap alternative.",
+  "test": "For each carousel, map and slider, find plain buttons that do the same thing."
+ },
+ {
+  "id": "2.5.2",
+  "name": "Pointer Cancellation",
+  "level": "A",
+  "since": "2.1",
+  "slug": "pointer-cancellation",
+  "who": [
+   "motor"
+  ],
+  "plain": "Actions fire on release, so a slip can be undone.",
+  "test": "Press on a control, slide off it and let go. Nothing should happen."
+ },
+ {
+  "id": "2.5.3",
+  "name": "Label in Name",
+  "level": "A",
+  "since": "2.1",
+  "slug": "label-in-name",
+  "who": [
+   "speech"
+  ],
+  "plain": "The accessible name contains the visible label.",
+  "test": "Say the words you see: \"click Search\". If aria-label uses other words, voice control cannot find it."
+ },
+ {
+  "id": "2.5.4",
+  "name": "Motion Actuation",
+  "level": "A",
+  "since": "2.1",
+  "slug": "motion-actuation",
+  "who": [
+   "motor"
+  ],
+  "plain": "Features triggered by shaking or tilting also have ordinary controls and can be turned off.",
+  "test": "Ask whether the device motion API is used. Usually not applicable on websites."
+ },
+ {
+  "id": "2.5.5",
+  "name": "Target Size (Enhanced)",
+  "level": "AAA",
+  "since": "2.1",
+  "slug": "target-size-enhanced",
+  "who": [
+   "motor"
+  ],
+  "plain": "Targets are at least 44 by 44 CSS px.",
+  "test": "Measure controls on a phone."
+ },
+ {
+  "id": "2.5.6",
+  "name": "Concurrent Input Mechanisms",
+  "level": "AAA",
+  "since": "2.1",
+  "slug": "concurrent-input-mechanisms",
+  "who": [
+   "motor"
+  ],
+  "plain": "People can switch between touch, mouse, keyboard and others.",
+  "test": "Use a touch laptop both ways."
+ },
+ {
+  "id": "2.5.7",
+  "name": "Dragging Movements",
+  "level": "AA",
+  "since": "2.2",
+  "slug": "dragging-movements",
+  "who": [
+   "motor"
+  ],
+  "plain": "Anything done by dragging can also be done with single taps or clicks.",
+  "test": "Check sortable lists, sliders, boards, maps and file drops for move buttons, inputs or a picker."
+ },
+ {
+  "id": "2.5.8",
+  "name": "Target Size (Minimum)",
+  "level": "AA",
+  "since": "2.2",
+  "slug": "target-size-minimum",
+  "who": [
+   "motor",
+   "low-vision"
+  ],
+  "plain": "Targets are at least 24 by 24 CSS px, or have enough space around them.",
+  "test": "Check icon rows, pagination, tags, close buttons and footer links on a phone. Links inside sentences are exempt."
+ },
+ {
+  "id": "3.1.1",
+  "name": "Language of Page",
+  "level": "A",
+  "since": "2.0",
+  "slug": "language-of-page",
+  "who": [
+   "blind"
+  ],
+  "plain": "The page declares its main language correctly.",
+  "test": "Check the lang value matches what is written, including on translated pages."
+ },
+ {
+  "id": "3.1.2",
+  "name": "Language of Parts",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "language-of-parts",
+  "who": [
+   "blind"
+  ],
+  "plain": "Passages in another language are marked.",
+  "test": "Look for quotes, language switchers and mixed-script text. Names and common loan words are exempt."
+ },
+ {
+  "id": "3.1.3",
+  "name": "Unusual Words",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "unusual-words",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Jargon and idioms are explained.",
+  "test": "Look for a glossary or inline definitions."
+ },
+ {
+  "id": "3.1.4",
+  "name": "Abbreviations",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "abbreviations",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Abbreviations are expanded.",
+  "test": "Check first use."
+ },
+ {
+  "id": "3.1.5",
+  "name": "Reading Level",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "reading-level",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Text suits a lower secondary reading level, or has a simpler version.",
+  "test": "Run a readability check on key pages."
+ },
+ {
+  "id": "3.1.6",
+  "name": "Pronunciation",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "pronunciation",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "Pronunciation is given where meaning depends on it.",
+  "test": "Mostly relevant to names and some languages."
+ },
+ {
+  "id": "3.2.1",
+  "name": "On Focus",
+  "level": "A",
+  "since": "2.0",
+  "slug": "on-focus",
+  "who": [
+   "blind",
+   "cognitive",
+   "motor"
+  ],
+  "plain": "Focusing something does not trigger a surprise.",
+  "test": "Tab through the page. Nothing should submit, navigate or open a window because focus arrived."
+ },
+ {
+  "id": "3.2.2",
+  "name": "On Input",
+  "level": "A",
+  "since": "2.0",
+  "slug": "on-input",
+  "who": [
+   "blind",
+   "cognitive",
+   "motor"
+  ],
+  "plain": "Changing a value does not trigger a surprise without warning.",
+  "test": "Change each select, radio and checkbox with the keyboard. The page should not jump away."
+ },
+ {
+  "id": "3.2.3",
+  "name": "Consistent Navigation",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "consistent-navigation",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "Repeated navigation keeps the same order on every page.",
+  "test": "Compare the header and footer on several templates, including checkout, blog and account pages."
+ },
+ {
+  "id": "3.2.4",
+  "name": "Consistent Identification",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "consistent-identification",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "The same function has the same name and icon everywhere.",
+  "test": "Compare search, cart, download and close across pages."
+ },
+ {
+  "id": "3.2.5",
+  "name": "Change on Request",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "change-on-request",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "Big changes happen only when asked for.",
+  "test": "Check for automatic redirects and new windows."
+ },
+ {
+  "id": "3.2.6",
+  "name": "Consistent Help",
+  "level": "A",
+  "since": "2.2",
+  "slug": "consistent-help",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Help such as contact details or chat stays in the same relative place.",
+  "test": "On pages that offer help, check it appears in the same order. This does not require you to add help."
+ },
+ {
+  "id": "3.3.1",
+  "name": "Error Identification",
+  "level": "A",
+  "since": "2.0",
+  "slug": "error-identification",
+  "who": [
+   "blind",
+   "cognitive",
+   "cvd"
+  ],
+  "plain": "Errors are described in text and point to the field.",
+  "test": "Submit forms empty and with bad values. Is each error in words, next to its field and announced?"
+ },
+ {
+  "id": "3.3.2",
+  "name": "Labels or Instructions",
+  "level": "A",
+  "since": "2.0",
+  "slug": "labels-or-instructions",
+  "who": [
+   "cognitive",
+   "blind"
+  ],
+  "plain": "Fields have visible labels and any rules are given up front.",
+  "test": "Fill in a field: is the label still visible? Are formats, required fields and limits stated before submission?"
+ },
+ {
+  "id": "3.3.3",
+  "name": "Error Suggestion",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "error-suggestion",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Error messages say how to fix the problem.",
+  "test": "Check messages go past \"invalid\": \"Enter a date after today, such as 27 3 2027\"."
+ },
+ {
+  "id": "3.3.4",
+  "name": "Error Prevention (Legal, Financial, Data)",
+  "level": "AA",
+  "since": "2.0",
+  "slug": "error-prevention-legal-financial-data",
+  "who": [
+   "cognitive",
+   "motor"
+  ],
+  "plain": "Legal, money and data-changing submissions can be reversed, checked or confirmed.",
+  "test": "Walk through payment, contracts and account deletion up to the last step. Look for a review page, undo or confirmation."
+ },
+ {
+  "id": "3.3.5",
+  "name": "Help",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "help",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Context-sensitive help is available.",
+  "test": "Check complex fields for hints."
+ },
+ {
+  "id": "3.3.6",
+  "name": "Error Prevention (All)",
+  "level": "AAA",
+  "since": "2.0",
+  "slug": "error-prevention-all",
+  "who": [
+   "cognitive",
+   "motor"
+  ],
+  "plain": "Any submission can be reversed, checked or confirmed.",
+  "test": "As 3.3.4, for every form."
+ },
+ {
+  "id": "3.3.7",
+  "name": "Redundant Entry",
+  "level": "A",
+  "since": "2.2",
+  "slug": "redundant-entry",
+  "who": [
+   "cognitive",
+   "motor"
+  ],
+  "plain": "People are not asked for the same information twice in one process.",
+  "test": "Go through checkout or sign-up. Earlier answers should be filled in or selectable, such as \"billing same as delivery\"."
+ },
+ {
+  "id": "3.3.8",
+  "name": "Accessible Authentication (Minimum)",
+  "level": "AA",
+  "since": "2.2",
+  "slug": "accessible-authentication-minimum",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Signing in does not depend on memory or puzzles without help.",
+  "test": "Check paste and password managers work, codes can be pasted, and any puzzle CAPTCHA has another route."
+ },
+ {
+  "id": "3.3.9",
+  "name": "Accessible Authentication (Enhanced)",
+  "level": "AAA",
+  "since": "2.2",
+  "slug": "accessible-authentication-enhanced",
+  "who": [
+   "cognitive"
+  ],
+  "plain": "Signing in never uses object or picture recognition.",
+  "test": "As 3.3.8, with no image puzzles."
+ },
+ {
+  "id": "4.1.2",
+  "name": "Name, Role, Value",
+  "level": "A",
+  "since": "2.0",
+  "slug": "name-role-value",
+  "who": [
+   "blind",
+   "speech"
+  ],
+  "plain": "Custom controls expose their name, role and state.",
+  "test": "Use a screen reader on each custom widget: does it say what it is, what it is called, and when it changes?"
+ },
+ {
+  "id": "4.1.3",
+  "name": "Status Messages",
+  "level": "AA",
+  "since": "2.1",
+  "slug": "status-messages",
+  "who": [
+   "blind",
+   "low-vision"
+  ],
+  "plain": "Updates are announced without moving focus.",
+  "test": "Trigger search results, add to cart, saving, loading and form success. Each should be spoken once."
+ }
+]

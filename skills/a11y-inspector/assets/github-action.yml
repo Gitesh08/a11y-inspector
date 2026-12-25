@@ -1,0 +1,23 @@
+# Copy to .github/workflows/accessibility.yml in the site you want to check.
+# Fails the build when a serious or critical problem is found, and keeps the report.
+name: Accessibility
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci && npm run build            # change to your build command
+      - uses: actions/checkout@v4
+        with:
+          repository: YOUR-GITHUB-USERNAME/a11y-inspector
+          path: .a11y-inspector
+      - run: node .a11y-inspector/skills/a11y-inspector/scripts/setup.mjs
+      - run: node .a11y-inspector/skills/a11y-inspector/scripts/audit.mjs dist --crawl --max 10 --fail-on serious   # change dist to your build folder
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: accessibility-report, path: a11y-report }
