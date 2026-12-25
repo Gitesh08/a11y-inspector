@@ -11,11 +11,11 @@ You ask in plain words. It opens the site in a real browser, tests it against WC
 **Claude Code**
 
 ```sh
-claude plugin marketplace add YOUR-GITHUB-USERNAME/a11y-inspector
+claude plugin marketplace add Gitesh08/a11y-inspector
 claude plugin install a11y-inspector@a11y-inspector
 ```
 
-**Claude app:** download `a11y-inspector.skill` from the [latest release](https://github.com/YOUR-GITHUB-USERNAME/a11y-inspector/releases/latest) and add it as a skill.
+**Claude app:** download `a11y-inspector.skill` from the [latest release](https://github.com/Gitesh08/a11y-inspector/releases/latest) and add it as a skill.
 
 **Other coding agents that read skills:** copy the `skills/a11y-inspector` folder to where your agent keeps skills.
 

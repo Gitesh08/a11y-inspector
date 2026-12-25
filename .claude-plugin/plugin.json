@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Audits websites for accessibility end to end, fixes the code and proves the fix. WCAG 2.2, contrast, keyboard, focus, reflow, colour vision and inclusive components.",
   "author": { "name": "YOUR NAME" },
-  "homepage": "https://github.com/YOUR-GITHUB-USERNAME/a11y-inspector",
-  "repository": "https://github.com/YOUR-GITHUB-USERNAME/a11y-inspector",
+  "homepage": "https://github.com/Gitesh08/a11y-inspector",
+  "repository": "https://github.com/Gitesh08/a11y-inspector",
   "license": "MIT",
   "keywords": ["accessibility", "a11y", "wcag", "contrast", "inclusive-design", "audit"]
 }

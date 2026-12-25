@@ -14,7 +14,7 @@ jobs:
       - run: npm ci && npm run build            # change to your build command
       - uses: actions/checkout@v4
         with:
-          repository: YOUR-GITHUB-USERNAME/a11y-inspector
+          repository: Gitesh08/a11y-inspector
           path: .a11y-inspector
       - run: node .a11y-inspector/skills/a11y-inspector/scripts/setup.mjs
       - run: node .a11y-inspector/skills/a11y-inspector/scripts/audit.mjs dist --crawl --max 10 --fail-on serious   # change dist to your build folder
